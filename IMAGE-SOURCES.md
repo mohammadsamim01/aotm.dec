@@ -1,0 +1,47 @@
+# Contextual photographs
+
+Stock photography is loaded from Pexels; source pages for updated placements are listed below. The photos are references, not AI-generated outputs. Existing general gallery sources remain linked on their cards.
+
+- index-photo-1: [Color in the desert](https://www.pexels.com/photo/9989644/) — Visual art
+- index-photo-2: [Behind the camera](https://www.pexels.com/photo/2608519/) — Film production
+- index-photo-3: [The retouching desk](https://www.pexels.com/photo/7014918/) — Photo editing
+- index-photo-4: [A creative desk](https://www.pexels.com/photo/15422288/) — Creative work
+- index-lab-visual: [Desert sunset](https://www.pexels.com/photo/27454939/) — Landscape
+- index-lab-sound: [Recording studio](https://www.pexels.com/photo/7586656/) — Audio production
+- index-lab-motion: [Film setup](https://www.pexels.com/photo/33899322/) — Video production
+- index-lab-edit: [Digital retouching](https://www.pexels.com/photo/7014922/) — Photo editing
+- index-tool-photo: [Photo editing setup](https://www.pexels.com/photo/16313651/) — Photo editing
+- index-tool-write: [Notebook and laptop](https://www.pexels.com/photo/5951359/) — Writing
+- index-tool-music: [Mixing console](https://www.pexels.com/photo/12575726/) — Music production
+- index-tool-video: [Cinema camera](https://www.pexels.com/photo/7709693/) — Filmmaking
+- index-tool-chat: [A thinking space](https://www.pexels.com/photo/9222404/) — Workspace
+- index-tool-image: [Colorful architecture](https://www.pexels.com/photo/1182252/) — Visual inspiration
+- explore-photo-1: [Desert textures](https://www.pexels.com/photo/17507936/) — Visual inspiration
+- explore-photo-2: [Editing wedding photos](https://www.pexels.com/photo/7806664/) — Photo editing
+- explore-photo-3: [Sound engineer](https://www.pexels.com/photo/4988144/) — Music production
+- explore-photo-4: [On set](https://www.pexels.com/photo/8880279/) — Filmmaking
+- writing-motion-dunes: [From idea to draft](https://www.pexels.com/photo/4962995/) — Writing / planning
+- writing-motion-record: [A writer’s workspace](https://www.pexels.com/photo/5439164/) — Writing / productivity
+- music-photo-1: [Producing a track](https://www.pexels.com/photo/8197345/) — Recording studio
+- music-motion-vinyl: [Studio microphone](https://www.pexels.com/photo/10933702/) — Audio / recording
+- music-motion-record: [Fine-tuning the mix](https://www.pexels.com/photo/37086313/) — Audio / mixing
+- video-photo-1: [Studio cameras](https://www.pexels.com/photo/34516665/) — Film production
+- video-motion-road: [Behind the scenes](https://www.pexels.com/photo/7212455/) — Video / cinematography
+- video-motion-space: [Film crew at work](https://www.pexels.com/photo/23628146/) — Video / production
+- photo-editor-motion-helmet: [Digital photo workflow](https://www.pexels.com/photo/7015062/) — Photography / editing
+- photo-editor-motion-record: [Refining an image](https://www.pexels.com/photo/16313647/) — Photography / retouching
+- image-generator-motion-space: [Dunes at sunrise](https://www.pexels.com/photo/39043443/) — Visual / landscape
+- image-generator-motion-jelly: [Sandstone in sunlight](https://www.pexels.com/photo/30011797/) — Visual / color study
+- image-generator-photo-1: [Desert silhouette](https://www.pexels.com/photo/16299830/) — Visual / landscape
+- image-generator-photo-2: [Rainbow over desert](https://www.pexels.com/photo/30478428/) — Visual / color
+- image-generator-photo-3: [Rocky desert](https://www.pexels.com/photo/28949991/) — Visual / texture
+- login-art: [A focused workspace](https://www.pexels.com/photo/32755775/) — Technology
+- signup-art: [A fresh workspace](https://www.pexels.com/photo/6779307/) — Technology
+- explore-real-1: [Notes in progress](https://www.pexels.com/photo/5306421/) — Writing
+- explore-real-2: [Making music](https://www.pexels.com/photo/8412347/) — Music
+- explore-real-3: [Preparing a photo edit](https://www.pexels.com/photo/34225009/) — Photo editing
+- explore-real-4: [Preparing a shoot](https://www.pexels.com/photo/34598075/) — Video
+- explore-real-5: [Light and color](https://www.pexels.com/photo/28896836/) — Visual inspiration
+- explore-real-6: [A productive desk](https://www.pexels.com/photo/7213096/) — Chat & ideas
+- explore-real-7: [Dune shadows](https://www.pexels.com/photo/17507930/) — Visual inspiration
+- explore-real-8: [Recording vocals](https://www.pexels.com/photo/8133381/) — Music
