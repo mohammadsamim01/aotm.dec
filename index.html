@@ -1,0 +1,45 @@
+<!doctype html>
+<html data-theme="light" lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content">
+<title>Veylo | Chat</title><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNDAgNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iMTMiIGZpbGw9IiMxOTJlNTAiLz48cGF0aCBkPSJNNyAxMGg3bDYgMTUgNi0xNWg3TDIzIDMxaC02WiIgZmlsbD0id2hpdGUiLz48L3N2Zz4K"><link rel="stylesheet" href="style.css">
+<link href="chat.css" rel="stylesheet"></head><body data-theme="light" class="genz page-chat-home"><header class="topbar"><div class="wrap nav"><a aria-label="Veylo home" class="brand" href="index.html"><svg aria-hidden="true" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#192e50" height="40" rx="13" width="40"></rect><path d="M7 10h7l6 15 6-15h7L23 31h-6Z" fill="#f2f6ff"></path></svg>veylo</a>
+<nav aria-label="Main navigation" class="navlinks"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="explore.html">Services</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></nav>
+<div class="header-controls"><a class="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme" href="dark/index.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg></a><div class="nav-actions"><a class="btn btn-outline" href="login.html">Log in</a><a class="btn btn-primary" href="signup.html">Get started <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></div><details class="mobile-nav"><summary aria-label="Open navigation"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></summary>
+<nav aria-label="Mobile navigation" class="mobile-menu"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="explore.html">Services</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a><a href="login.html">Log in</a><a class="btn btn-primary" href="signup.html">Get started</a></nav>
+</details></div>
+</div></header>
+
+<div id="workspace">
+<input class="sr" type="checkbox" id="sidebar" aria-label="Toggle chats">
+<div class="shell">
+<label class="shade" for="sidebar"></label>
+<aside>
+<div class="line"><strong>Chats</strong><label class="control" for="sidebar" title="Collapse sidebar"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v16H3zM10 4v16"/></svg></label></div>
+<a class="new" href="index.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4H4v16h16v-8M10 14l1-4 8-8 3 3-8 8z"/></svg> New chat</a>
+<a href="explore.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg> Explore tools</a>
+</aside>
+<div class="space">
+<div class="toolbar">
+<label class="control" for="sidebar" title="Toggle sidebar"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v16H3zM10 4v16"/></svg></label>
+<a class="control" href="index.html" aria-label="New chat"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4H4v16h16v-8M10 14l1-4 8-8 3 3-8 8z"/></svg></a>
+<details class="modes">
+<summary>Veylo <span class="auto">Auto</span><span class="instant">Instant</span><span class="thinking">Thinking</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"/></svg></summary>
+<div class="choices">
+<label><input name="mode" type="radio" checked id="auto"><span>Auto<small>Adapt to the question</small></span></label>
+<label><input name="mode" type="radio" id="instant"><span>Instant<small>Quick, concise answers</small></span></label>
+<label><input name="mode" type="radio" id="thinking"><span>Thinking<small>Detailed analysis and checks</small></span></label>
+</div></details>
+</div>
+<main id="main">
+<h1>What can I help with?</h1>
+<form action="#offline" autocomplete="off">
+<textarea aria-label="Message Veylo" placeholder="Ask anything" rows="1" required></textarea>
+<div class="line">
+<details class="attach"><summary class="control" aria-label="Choose a file"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M4 12h16"/></svg></summary><div><input type="file" aria-label="Choose a local file"><small>Local selection only. Files are not uploaded.</small></div></details>
+<button class="control" aria-label="Send message"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></button>
+</div>
+</form>
+<p id="offline" role="status">Chat replies are unavailable in this HTML and CSS version. Your message stays on this page. <a href="#main">Dismiss</a></p>
+</main>
+</div></div></div>
+</body></html>

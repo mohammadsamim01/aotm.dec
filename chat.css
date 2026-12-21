@@ -1,0 +1,90 @@
+#workspace {
+  --text:#172337;--sub:#54627a;--panel:#ffffff75;--edge:#ffffffde;
+  --sheet:#fffffff5;--over:#365a8910;--send:#172337;--arrow:white;--border:#33496b20;
+  color:var(--text);font:15px/1.5 system-ui,sans-serif;
+}
+html[data-theme=dark] #workspace {
+  --text:#f5f7fb;--sub:#b3bfd0;--panel:#161e2c9e;--edge:#ffffff20;
+  --sheet:#202936;--over:#ffffff10;--send:#fff;--arrow:#182235;--border:#ffffff19;
+  color-scheme:dark;
+}
+#workspace .sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+#workspace .shell {
+  display:flex;position:relative;isolation:isolate;height:100%;width:min(1420px,calc(100% - 48px));
+  margin:auto;gap:14px;padding-bottom:20px;
+}
+#workspace :is(.space,aside) {
+  background:var(--panel);border:1px solid var(--edge);border-radius:25px;backdrop-filter:blur(24px);
+  box-shadow:0 5px 24px #18396412;display:flex;flex-direction:column;min-width:0;
+}
+#workspace .space{flex:1;overflow:auto}
+#workspace aside{width:254px;padding:13px;gap:4px}
+#workspace aside strong{padding-left:11px}
+#workspace aside .line{margin-bottom:8px}
+#workspace :is(.line,.toolbar,summary,aside a,.control){display:flex;align-items:center;gap:9px}
+#workspace .line{justify-content:space-between}
+#workspace :is(.control,summary,aside a,.choices label){
+  cursor:pointer;border:none;background:transparent;color:inherit;border-radius:12px;min-height:40px;
+  font-size:14px;padding:0 10px;text-decoration:none;transition:background .16s;
+}
+#workspace :is(.control,summary,aside a,.choices label):hover,#workspace aside .new,#workspace .choices label:has(:checked){background:var(--over)}
+#workspace .control{justify-content:center;width:40px}
+#workspace .toolbar{position:relative;z-index:2;padding:12px;gap:1px}
+#workspace summary{font-size:18px;font-weight:600;letter-spacing:-.5px;list-style:none}
+#workspace summary::-webkit-details-marker{display:none}
+#workspace summary svg{width:15px}
+#workspace summary span{display:none;font-size:15px;font-weight:450;color:var(--sub);letter-spacing:0}
+#workspace .modes:has(#auto:checked) .auto,
+#workspace .modes:has(#instant:checked) .instant,
+#workspace .modes:has(#thinking:checked) .thinking{display:inline}
+#workspace .choices{
+  position:absolute;top:57px;left:14px;background:var(--sheet);padding:7px;border:1px solid var(--border);
+  border-radius:18px;width:min(280px,92%);box-shadow:0 8px 36px #14243a20;
+}
+#workspace .choices label{display:flex;align-items:center;padding:10px;gap:12px;font-weight:550}
+#workspace .choices input{margin:0;width:16px;height:16px;accent-color:#3666cd}
+#workspace small{display:block;color:var(--sub);font-size:13px;font-weight:400;margin-top:2px}
+#workspace main{margin:auto;width:min(760px,calc(100% - 48px));padding:0 0 clamp(56px,15vh,164px)}
+#workspace h1{text-align:center;font:550 clamp(26px,2.5vw,34px)/1.2 system-ui,sans-serif;color:inherit;letter-spacing:-1.15px;margin:0 0 28px}
+#workspace form{
+  border:1px solid var(--border);border-radius:29px;background:var(--sheet);
+  box-shadow:0 3px 14px #15355f0c,0 1px 4px #17233708;padding:13px 12px 10px;
+}
+#workspace form:focus-within{border-color:#7698ce88}
+#workspace textarea{
+  display:block;width:100%;padding:3px 9px;resize:vertical;font-size:16px;min-height:39px;
+  max-height:24dvh;outline:none;background:none;border:none;box-shadow:none;color:inherit;field-sizing:content;
+}
+#workspace textarea::placeholder{color:var(--sub)}
+#workspace form .control{border-radius:50%}
+#workspace form button{background:var(--send);color:var(--arrow);margin-left:auto}
+#workspace form button:hover{opacity:.85;background:var(--send)}
+
+#sidebar:focus-visible~.shell label[for=sidebar]{outline:2px solid #487fe4}
+#workspace #offline{display:none}
+#workspace #offline:target{display:block;margin:14px auto;padding:10px 15px;background:var(--sheet);border-radius:16px;font-size:14px}
+#workspace #offline a{text-decoration:underline}
+#workspace .shade{display:none}
+@media(min-width:801px){
+ #workspace #sidebar:checked~.shell aside,#workspace #sidebar:not(:checked)~.shell .toolbar>.control{display:none}
+}
+@media(max-width:800px){
+ #workspace .shell{width:calc(100% - 24px);padding-bottom:12px}
+ #workspace aside{position:absolute;z-index:6;inset:0 auto 12px 0;background:var(--sheet);width:min(285px,87%)}
+ #workspace #sidebar:not(:checked)~.shell aside{display:none}
+ #workspace #sidebar:checked~.shell .shade{display:block;position:absolute;inset:0 0 12px;border-radius:24px;background:#0e203644;z-index:5}
+ #workspace main{width:calc(100% - 24px);padding-bottom:12vh}
+ #workspace .toolbar{padding:9px 6px}
+ #workspace h1{font-size:clamp(21px,6.5vw,29px)}
+}
+@media(max-height:550px){
+ #workspace main{padding-bottom:8px}
+ #workspace h1{margin-bottom:12px}
+ #workspace .toolbar{padding:3px 8px}
+ #workspace .choices{top:43px;max-height:55dvh;overflow:auto}
+}
+
+#workspace .attach{position:relative}
+#workspace .attach summary svg{width:23px;height:23px}
+#workspace .attach div{position:absolute;bottom:48px;left:0;width:min(300px,74vw);background:var(--sheet);padding:16px;border-radius:18px;box-shadow:0 6px 30px #16224220;border:1px solid var(--border)}
+#workspace .attach input{max-width:100%;font-size:14px;margin-bottom:8px}
